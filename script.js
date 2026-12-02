@@ -14,7 +14,7 @@ function handleInput(e) {
 checkbox.addEventListener("change", function () {
     const color = document.getElementById("color").value;
     outputDiv.style.backgroundColor = color;
-}};
+});
 
 for (let i = 0; i < textfields.length; i++) {
     textfields[i].addEventListener("input", handleInput);
